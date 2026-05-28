@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Dji osmo pocket 3",
+    "description": "A portable camera with 4k video, 10-bit color , d log m color profile & slow-mo at 4k/120fps",
+    "price": "NGN 799,000"
+  },
+  {
+    "id": 2,
+    "name": "Sony Fx 3",
+    "description": "A mini hollywood cinema camera, with 12.1 mp full frame sensor.",
+    "price": "NGN 5,000,000"
+  },
+  {
+    "id": 3,
+    "name": "Canon EOS R5 C",
+    "description": "A hybrid camera that combines professional filmaking and high end photography.",
+    "price": "NGN 7,589,000"
+  },
+  {
+    "id": 4,
+    "name": "Blackmagic pocket cinema camera 6k",
+    "description": "Cinema focused camera for movie footage and professional color grading.",
+    "price": "NGN 2,350,000"
+  },
+  {
+    "id": 5,
+    "name": "iphone 12 pro camera",
+    "description": "ultra 4k hd camera with autofocus and motion blur lenses",
+    "price": "N 1,000,000"
+  }
+]
